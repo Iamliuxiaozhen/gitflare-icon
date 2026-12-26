@@ -1,4 +1,4 @@
 # gitflare-icon
 
-![logo+text](logo+text.png)
+![logo+text](logo+text-Horizontal.png)
 ![background](background.jpg)
